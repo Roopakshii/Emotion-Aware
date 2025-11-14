@@ -1,0 +1,228 @@
+/* --------------------------- */
+/* DARK NEON GLASS THEME       */
+/* --------------------------- */
+:root {
+  --accent1: #ff52ff;
+  --accent2: #00eaff;
+  --glass: rgba(255, 255, 255, 0.10);
+  --glass-border: rgba(255, 255, 255, 0.25);
+  --text-light: rgba(255, 255, 255, 0.96);
+  --text-dim: rgba(255, 255, 255, 0.65);
+
+  font-family: "Inter", sans-serif;
+  color: var(--text-light);
+}
+
+body {
+  margin: 0;
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+
+  background: radial-gradient(circle at 20% 20%, #2a0033, #000)
+      no-repeat fixed,
+    radial-gradient(circle at 90% 80%, #001b26, #000) no-repeat fixed;
+}
+
+/* MAIN WRAPPER */
+.vibrant-shell {
+  width: 100%;
+  max-width: 1650px;
+}
+
+/* --------------------------- */
+/* HEADER                      */
+/* --------------------------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-mark {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent1), var(--accent2));
+  box-shadow: 0 0 30px var(--accent1);
+}
+
+.logo-title {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.header-sub {
+  font-size: 16px;
+  color: var(--text-dim);
+}
+
+/* --------------------------- */
+/* GRID LAYOUT (BIGGER)        */
+/* --------------------------- */
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* --------------------------- */
+/* CARDS (BIGGER)              */
+/* --------------------------- */
+.card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 26px;
+  padding: 38px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.12);
+}
+
+h3,
+h4 {
+  margin: 0 0 22px 0;
+  font-size: 26px;
+}
+
+p,
+span,
+.label,
+.value {
+  font-size: 18px;
+}
+
+/* --------------------------- */
+/* TEXTAREA (FIXED ALIGNMENT)  */
+/* --------------------------- */
+textarea {
+  width: 100%;
+  min-height: 220px;
+  border-radius: 20px;
+  border: 1px solid var(--glass-border);
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 20px;
+  resize: none;
+}
+
+.controls {
+  margin-top: 18px;
+  display: flex;
+  gap: 14px;
+}
+
+.btn {
+  padding: 14px 26px;
+  border-radius: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  font-size: 17px;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: white;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+.btn.ghost {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-dim);
+}
+
+/* --------------------------- */
+/* META ROWS                   */
+/* --------------------------- */
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  font-size: 20px;
+}
+
+.summary {
+  margin-top: 14px;
+  font-size: 19px;
+}
+
+/* --------------------------- */
+/* HISTORY LIST                */
+/* --------------------------- */
+.history-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.history-list li {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-border);
+  padding: 20px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+/* --------------------------- */
+/* NEON MOOD TAGS              */
+/* --------------------------- */
+.pill {
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
+  color: white;
+}
+
+.mood-happy {
+  background: linear-gradient(90deg, #00eaff, #0077ff);
+  box-shadow: 0 0 12px #00eaff99;
+}
+.mood-stress {
+  background: linear-gradient(90deg, #ff0040, #ff7700);
+}
+.mood-sad {
+  background: linear-gradient(90deg, #6a5acd, #b19cd9);
+}
+.mood-anger {
+  background: linear-gradient(90deg, #ff0000, #ff6600);
+}
+.mood-calm {
+  background: linear-gradient(90deg, #00c996, #00ffa3);
+}
+.mood-neutral {
+  background: linear-gradient(90deg, #aaaaaa, #ffffff77);
+  color: #111;
+}
+
+/* --------------------------- */
+/* FOOTER                      */
+/* --------------------------- */
+.footer {
+  margin-top: 45px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--text-dim);
+}
